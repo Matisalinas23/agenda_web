@@ -1,0 +1,15 @@
+.createNote {
+    width: 50%;
+    padding: 1rem 2rem;
+    background-color: #3c3c3c;
+
+    display: block;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input {
+    height: 2rem;
+    background-color: #737373;
+    padding-left: 0.5rem;
+}
